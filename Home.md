@@ -1,6 +1,5 @@
 # Wiki Home Page: Haroon Sadiq ID: 22014598
 ## BSc Computing
-A paragraph of your interests in computing and why you enrolled in your course
 ## CO452 Lesson : Wed 13:30 Derek
 ## Course Work Assessment Part A
 1. [App01: LabClass]()   
