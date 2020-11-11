@@ -7,4 +7,4 @@
 3. [App03: Student Grades]  
 4. [App04: Stock Management]
 ## Course Work Assessment Part B
-1. [App01: LabClass](https://github.com/hsadiq32/BNU-CO452-HAROON/wiki/App05:-LabClass)   
+1. [App05: Product Stock](https://github.com/hsadiq32/BNU-CO452-HAROON/wiki/App05:-Product-Stock)   
