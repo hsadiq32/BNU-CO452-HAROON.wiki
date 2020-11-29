@@ -72,9 +72,15 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
-
+[add 1-7.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/add%201-7.txt)   
+[remove 8-9.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/remove%208-9.txt)   
+[print 10.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/print%2010.txt)   
+[deliver 11-12.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/deliver%2011-12.txt)   
+[sell 13-15.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/sell%2013-15.txt)   
+[search 16-17.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/search%2016-17.txt)   
+[lowstock 18-19.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/lowstock%2018-19.txt)   
+[restock 20-21.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/restock%2020-21.txt)   
+[rename 22-23.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/rename%2022-23.txt)   
 ## Evaluation (10  Marks)
 
 *The student must write a simple evaluation which includes 5 suggested improvements*
