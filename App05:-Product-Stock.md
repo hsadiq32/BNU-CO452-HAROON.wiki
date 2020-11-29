@@ -46,23 +46,25 @@ Once the basic menu is working then extend the menu to offer the following addit
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message |  | |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Added Successfully | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Added Successfully | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Added Successfully | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |Added Successfully  | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Added Successfully | |
+| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message | ID Conflict Error Message | |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Empty Name Error Message | |
+| 08 | Remove Product | id = 113| Product removed | Removed Successfully | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | ID Not Found Error Message | |
+| 10 | Print All Products | Print Chosen | 4 products listed | 4 products printed | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Delivered 8 Stock Successfully | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Invalid Inputted Quantity Error Message | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Sold 2 Stock Successfully, quantity = 6 | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | Error Message | Not enough stock available for inputted quantity Error Message | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Invalid Inputted Quantity Error Message | |   
+| 16 | Search Product Name | name = "Samsung" | 2 Products Listed | 2 Products Listed - found 2 Names | |
+| 17 | Search Product ID | name = "112" | 1 Products Listed | 1 Products Listed - found ID | |
+| 18 | Low Stock | amount = 2 | 3 Products Listed | 3 Products Listed | |
+| 19 | Low Stock Bigger Amount | amount = 10 | 4 Products Listed | 4 Products Listed | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
