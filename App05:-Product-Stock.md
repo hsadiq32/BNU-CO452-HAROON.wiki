@@ -65,6 +65,10 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 17 | Search Product ID | name = "112" | 1 Products Listed | 1 Products Listed - found ID | |
 | 18 | Low Stock | amount = 2 | 3 Products Listed | 3 Products Listed | |
 | 19 | Low Stock Bigger Amount | amount = 10 | 4 Products Listed | 4 Products Listed | |
+| 20 | Restock | amount = 3 | Restock 3 Products | Restock 3 Products | |
+| 21 | Restock low amount | amount = 2 | Restock 0 Products | Restock 0 Products | |
+| 22 | Rename | ID=112 Name=Pixel 4a | Replaced 'Samsung Galaxy S20' with 'Pixel 4a' | Replaced 'Samsung Galaxy S20' with 'Pixel 4a' | |
+| 23 | Rename | ID=204 Name=iPhone 3Gs | Error Message | Invalid ID Error Message | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
