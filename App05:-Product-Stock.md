@@ -32,12 +32,13 @@ Once the basic menu is working then extend the menu to offer the following addit
 7. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 8. **Quit** the application
 ## Program Design
+![Classes](https://raw.githubusercontent.com/hsadiq32/BNU-CO452-HAROON/master/app05-stock/Classes.JPG)
 ### UML: Use Case Diagram
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
 ### UML: Class Diagram (10 marks)
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
+![UML: Class Diagram](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/UML.JPG)   
 *The student must replace this UML diagram with their own class diagram!*
 ## Testing
 
