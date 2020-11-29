@@ -82,5 +82,15 @@ Once the basic menu is working then extend the menu to offer the following addit
 [restock 20-21.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/restock%2020-21.txt)   
 [rename 22-23.txt](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/rename%2022-23.txt)   
 ## Evaluation (10  Marks)
+**1.** Add Login System allowing Employees to manage stock while customers would have accounts with less root features but possess a basket option solely for buying and tracking orders.
+
+**2.** Using SQL database for storing program data instead of temporarily being stored in the RAM which resets every time the program restarts.
+
+**3.** Creating a API Java central server to ping product data live from the stock warehouse allowing the system to be integrated anywhere with an internet connection, allowing customers to browse and access products on the go and employees to manage stock data in different locations. Which also gives the possibilities of stitching a front end GUI with information fed by this API server, allowing a wider degree of potential customers.
+
+**4.** Add encryption to keep variable data safe, especially if customers will be ordering with this system.
+
+**5.** Have a History log for all activity to be filtered for many solutions, for example purchase history for a customer, statistics on sale data, invoice reports and much more.
+
 
 *The student must write a simple evaluation which includes 5 suggested improvements*
