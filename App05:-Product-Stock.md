@@ -33,7 +33,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 ## Program Design
 ![Classes](https://raw.githubusercontent.com/hsadiq32/BNU-CO452-HAROON/master/app05-stock/Classes.JPG)
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/hsadiq32/BNU-CO452-HAROON/blob/master/app05-stock/UML%20Use%20Case%20Diagram.JPG)
 
 ### UML: Class Diagram (10 marks)
 
